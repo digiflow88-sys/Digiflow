@@ -36,13 +36,13 @@ export const portfolioProjects: ProjectItem[] = [
     id: 'hotel-booking-website',
     category: 'websites',
     image: '/src/assets/images/project_hotel_booking_1797062353171.jpg',
-    liveDemoUrl: null,
+    liveDemoUrl: 'https://hotelmandemo.netlify.app/',
     isDemo: true,
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'WhatsApp Enquiry'],
     en: {
       title: 'Hotel Booking Website',
       categoryLabel: 'Business Websites',
-      statusLabel: 'Concept Project',
+      statusLabel: 'Demo Project',
       shortDescription:
         'A conversion-focused hospitality showcase built for boutique hotels, villas, and guest houses to present rooms and capture direct booking enquiries.',
       overview:
@@ -120,7 +120,7 @@ export const portfolioProjects: ProjectItem[] = [
     id: 'inventory-management-system',
     category: 'management',
     image: '/src/assets/images/project_inventory_app_1797062352681.jpg',
-    liveDemoUrl: null,
+    liveDemoUrl: 'https://inventory-management-ry7m.netlify.app/',
     isDemo: true,
     stack: ['React', 'TypeScript', 'Database Integration', 'Role Access'],
     en: {
