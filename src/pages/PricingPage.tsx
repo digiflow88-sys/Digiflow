@@ -12,13 +12,13 @@ export function PricingPage() {
       <PageMeta title={t.meta.pricingTitle} description={t.pricingPage.subtitle} />
 
       {/* Page Header */}
-      <section className="bg-white border-b border-slate-200/80 py-14 sm:py-20">
+      <section className="bg-white border-b border-slate-200/80 py-10 sm:py-14 lg:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-3">
+            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-2.5">
               {t.pricingPage.eyebrow}
             </p>
-            <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#10253D] tracking-tight">
+            <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#10253D] tracking-tight">
               {t.pricingPage.title}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#253449] leading-relaxed">
@@ -29,9 +29,9 @@ export function PricingPage() {
       </section>
 
       {/* Pricing Cards */}
-      <section className="py-14 lg:py-20 bg-[#F5F7FA]">
+      <section className="py-10 sm:py-14 lg:py-16 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
             {t.pricingPage.packages.map((pkg) => (
               <div
                 key={pkg.id}

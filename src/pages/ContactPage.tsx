@@ -225,16 +225,16 @@ export function ContactPage() {
       <PageMeta title={t.meta.contactTitle} description={t.contactPage.subtitle} />
 
       {/* Page Header */}
-      <section className="bg-white border-b border-slate-200/80 py-14 sm:py-20">
+      <section className="bg-white border-b border-slate-200/80 py-10 sm:py-14 lg:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-3">
+            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-2.5">
               {t.contactPage.eyebrow}
             </p>
-            <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#10253D] tracking-tight">
+            <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#10253D] tracking-tight">
               {t.contactPage.title}
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#253449] leading-relaxed">
+            <p className="mt-3 sm:mt-4 text-sm sm:text-base lg:text-lg text-[#253449] leading-relaxed">
               {t.contactPage.subtitle}
             </p>
           </div>
@@ -242,9 +242,9 @@ export function ContactPage() {
       </section>
 
       {/* Contact Layout */}
-      <section className="py-14 lg:py-20 bg-[#F5F7FA]">
+      <section className="py-10 sm:py-14 lg:py-16 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
             {/* Left Info Column */}
             <div className="lg:col-span-4 space-y-6">
               <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-7 space-y-6">

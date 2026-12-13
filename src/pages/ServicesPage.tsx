@@ -13,13 +13,13 @@ export function ServicesPage() {
       <PageMeta title={t.meta.servicesTitle} description={t.servicesPage.subtitle} />
 
       {/* Page Header */}
-      <section className="bg-white border-b border-slate-200/80 py-14 sm:py-20">
+      <section className="bg-white border-b border-slate-200/80 py-10 sm:py-14 lg:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-3">
+            <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-2.5">
               {t.servicesPage.eyebrow}
             </p>
-            <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#10253D] tracking-tight">
+            <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#10253D] tracking-tight">
               {t.servicesPage.title}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#253449] leading-relaxed">
@@ -33,15 +33,15 @@ export function ServicesPage() {
       </section>
 
       {/* Service Categories */}
-      <section className="py-14 lg:py-20 bg-[#F5F7FA]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <section className="py-10 sm:py-14 lg:py-16 bg-[#F5F7FA]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10">
           {t.servicesPage.categories.map((category, idx) => {
             const Icon = categoryIcons[idx] ?? Globe;
             return (
               <div
                 key={category.id}
                 id={category.id}
-                className="scroll-mt-24 bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-10"
+                className="scroll-mt-24 bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-8"
               >
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-slate-200">
                   <div className="max-w-2xl">

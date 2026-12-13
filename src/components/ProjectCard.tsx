@@ -15,8 +15,8 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
 
   return (
     <article className="group bg-white border border-slate-200/90 rounded-xl overflow-hidden flex flex-col transition-all duration-200 hover:border-[#168F87]/50 hover:shadow-md">
-      {/* Visual Preview Container (4:3) */}
-      <div className="relative aspect-[4/3] bg-[#F5F7FA] border-b border-slate-200/80 overflow-hidden">
+      {/* Visual Preview Container (16:10) */}
+      <div className="relative aspect-[16/10] bg-[#F5F7FA] border-b border-slate-200/80 overflow-hidden">
         {!imageError ? (
           <img
             src={project.image}
@@ -27,37 +27,37 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
           />
         ) : (
-          <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#10253D] to-[#173B59] text-white">
-            <Layers className="w-8 h-8 text-[#DDF3EF] mb-2" aria-hidden="true" />
+          <div className="w-full h-full flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-[#10253D] to-[#173B59] text-white">
+            <Layers className="w-7 h-7 text-[#DDF3EF] mb-1.5" aria-hidden="true" />
             <span className="text-sm font-semibold">{content.title}</span>
-            <span className="text-xs text-slate-300 mt-1">{content.statusLabel}</span>
+            <span className="text-xs text-slate-300 mt-0.5">{content.statusLabel}</span>
           </div>
         )}
       </div>
 
       {/* Card Body */}
-      <div className="p-6 flex flex-col flex-1">
+      <div className="p-4 sm:p-5 flex flex-col flex-1">
         {/* Clean Unboxed Metadata */}
-        <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-[#738195] mb-2">
+        <div className="flex flex-wrap items-center gap-1.5 text-[11px] sm:text-xs font-medium text-[#738195] mb-1.5">
           <span className="text-[#168F87] font-semibold">{content.statusLabel}</span>
           <span aria-hidden="true">·</span>
           <span>{content.categoryLabel}</span>
         </div>
 
-        <h3 className="font-display text-lg font-bold text-[#10253D] leading-snug">
+        <h3 className="font-display text-base sm:text-lg font-bold text-[#10253D] leading-snug">
           {content.title}
         </h3>
 
-        <p className="mt-2.5 text-sm text-[#253449] leading-relaxed">
+        <p className="mt-1.5 text-xs sm:text-sm text-[#253449] leading-relaxed">
           {content.shortDescription}
         </p>
 
         {/* Key Features */}
-        <div className="mt-4 pt-4 border-t border-slate-100 flex-1">
-          <p className="text-xs font-semibold text-[#738195] mb-2">
+        <div className="mt-3 pt-3 border-t border-slate-100 flex-1">
+          <p className="text-[11px] sm:text-xs font-semibold text-[#738195] mb-1.5">
             {t.portfolioPage.keyFeaturesLabel}
           </p>
-          <ul className="space-y-1.5 text-xs text-[#253449]">
+          <ul className="space-y-1 text-xs text-[#253449]">
             {content.features.slice(0, 4).map((feature) => (
               <li key={feature} className="flex items-start gap-2">
                 <span className="text-[#168F87] font-bold leading-4" aria-hidden="true">
@@ -70,14 +70,14 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
         </div>
 
         {/* Actions */}
-        <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+        <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2.5">
           <button
             type="button"
             onClick={() => onSelect(project)}
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#10253D] hover:text-[#168F87] transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#168F87] rounded-sm"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#10253D] hover:text-[#168F87] transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#168F87] rounded-sm py-1"
           >
             <span>{t.portfolioPage.viewDetails}</span>
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
           </button>
 
           {project.liveDemoUrl && (

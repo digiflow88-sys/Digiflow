@@ -26,7 +26,7 @@ export function FloatingWhatsApp() {
       rel="noopener noreferrer"
       aria-label={t.whatsapp.floatingLabel}
       title={t.whatsapp.floatingLabel}
-      className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 h-12 px-4 rounded-full bg-[#168F87] hover:bg-[#127972] text-white shadow-lg shadow-[#10253D]/20 transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10253D] focus-visible:ring-offset-2"
+      className="fixed bottom-4 right-4 z-40 inline-flex items-center justify-center sm:gap-2 w-11 h-11 sm:w-auto sm:h-11 sm:px-4 rounded-full bg-[#168F87] hover:bg-[#127972] text-white shadow-lg shadow-[#10253D]/20 transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10253D] focus-visible:ring-offset-2"
     >
       <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
       <span className="hidden sm:inline text-xs font-semibold whitespace-nowrap">

@@ -13,14 +13,14 @@ export function AboutPage() {
       <PageMeta title={t.meta.aboutTitle} description={t.about.intro1} />
 
       {/* Header + Overview */}
-      <section className="bg-white border-b border-slate-200/80 py-14 sm:py-20">
+      <section className="bg-white border-b border-slate-200/80 py-10 sm:py-14 lg:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             <div className="lg:col-span-7 flex flex-col justify-center">
-              <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-3">
+              <p className="text-xs sm:text-sm font-semibold text-[#168F87] tracking-wide mb-2.5">
                 {t.about.eyebrow}
               </p>
-              <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#10253D] tracking-tight">
+              <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#10253D] tracking-tight">
                 {t.about.title}
               </h1>
               <p className="mt-5 text-base sm:text-lg text-[#253449] leading-relaxed">
@@ -69,9 +69,9 @@ export function AboutPage() {
       </section>
 
       {/* Mission, Vision, Approach */}
-      <section className="py-16 lg:py-20 bg-[#F5F7FA]">
+      <section className="py-10 sm:py-14 lg:py-16 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
             <div className="bg-white border border-slate-200/90 rounded-xl p-7">
               <div className="w-10 h-10 rounded-lg bg-[#DDF3EF] flex items-center justify-center mb-4">
                 <Target className="w-5 h-5 text-[#168F87]" aria-hidden="true" />
@@ -112,7 +112,7 @@ export function AboutPage() {
       </section>
 
       {/* Technology We Use */}
-      <section className="py-16 lg:py-20 bg-white border-t border-slate-200/80">
+      <section className="py-10 sm:py-14 lg:py-16 bg-white border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#10253D] tracking-tight">
