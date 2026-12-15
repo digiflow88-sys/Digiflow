@@ -579,7 +579,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'starter-website',
           name: 'Starter Website',
-          price: 'LKR 25,000',
+          price: 'LKR 35,000',
           summary: 'Ideal for small businesses establishing a clean, trustworthy online presence.',
           highlighted: false,
           features: [
@@ -593,7 +593,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'professional-website',
           name: 'Professional Website',
-          price: 'LKR 45,000',
+          price: 'LKR 60,000',
           summary: 'Designed for growing companies, hotels, and service providers needing multi-page depth.',
           highlighted: true,
           features: [
@@ -608,7 +608,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'custom-web-application',
           name: 'Custom Web Application',
-          price: 'LKR 75,000',
+          price: 'LKR 100,000',
           summary: 'Built for organizations requiring tailored dashboards, databases, and operational tools.',
           highlighted: false,
           features: [
@@ -1055,7 +1055,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'starter-website',
           name: 'Starter Website',
-          price: 'LKR 25,000',
+          price: 'LKR 35,000',
           summary: 'தெளிவான மற்றும் நம்பகமான இணைய இருப்பைத் தொடங்க விரும்பும் சிறு வணிகங்களுக்கு ஏற்றது.',
           highlighted: false,
           features: [
@@ -1069,7 +1069,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'professional-website',
           name: 'Professional Website',
-          price: 'LKR 45,000',
+          price: 'LKR 60,000',
           summary: 'பல பக்கங்களுடன் கூடிய விரிவான தளம் தேவைப்படும் நிறுவனங்கள் மற்றும் ஹோட்டல்களுக்கு ஏற்றது.',
           highlighted: true,
           features: [
@@ -1084,7 +1084,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           id: 'custom-web-application',
           name: 'Custom Web Application',
-          price: 'LKR 75,000',
+          price: 'LKR 100,000',
           summary: 'தனிப்பயன் பலகை, தரவுத்தளம் மற்றும் உள் மேலாண்மை வசதிகள் தேவைப்படும் நிறுவனங்களுக்கு.',
           highlighted: false,
           features: [
