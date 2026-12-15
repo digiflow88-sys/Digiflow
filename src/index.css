@@ -1,28 +1,49 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   :root {
-    --df-navy: #10253D;
-    --df-navy-secondary: #173B59;
-    --df-teal: #168F87;
-    --df-teal-light: #DDF3EF;
-    --df-bg: #F5F7FA;
+    --df-canvas: #ECF0F3;
     --df-surface: #FFFFFF;
-    --df-text: #253449;
-    --df-muted: #738195;
+    --df-card-bg: linear-gradient(145deg, #e2e8ec, #ffffff);
+    --df-card-hover: linear-gradient(145deg, #ffffff, #e2e8ec);
+    --df-shadow: 5px 5px 15px #D1D9E6, -5px -5px 15px #ffffff;
+    --df-shadow-sm: 3px 3px 9px #D1D9E6, -3px -3px 9px #ffffff;
+    --df-border: rgba(13, 36, 92, 0.08);
+    --df-navy: #0D245C;
+    --df-accent: #E85D04;
+    --df-accent-hover: #D14E00;
+    --df-teal: #168F87;
+    --df-heading: #1E2125;
+    --df-body: #3C3E41;
+    --df-muted: #64748B;
+  }
+
+  .dark {
+    --df-canvas: #212428;
+    --df-surface: #1B1E22;
+    --df-card-bg: linear-gradient(145deg, #1e2024, #23272b);
+    --df-card-hover: linear-gradient(145deg, #23272b, #1c1e22);
+    --df-shadow: 10px 10px 19px #181a1d, -10px -10px 19px #262a2e;
+    --df-shadow-sm: 5px 5px 12px #181a1d, -5px -5px 12px #262a2e;
+    --df-border: rgba(255, 255, 255, 0.06);
+    --df-heading: #F1F5F9;
+    --df-body: #C4CFDE;
+    --df-muted: #878E99;
   }
 
   html {
     scroll-behavior: smooth;
-    background-color: #F5F7FA;
-    color: #253449;
+    background-color: var(--df-canvas);
+    color: var(--df-body);
   }
 
   body {
     font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background-color: #F5F7FA;
-    color: #253449;
+    background-color: var(--df-canvas);
+    color: var(--df-body);
     overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
   html[lang="ta"] body {
@@ -43,19 +64,51 @@
   }
 }
 
-/* Subtle architectural grid background */
-.bg-architectural-grid {
-  background-image:
-    linear-gradient(to right, rgba(16, 37, 61, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(16, 37, 61, 0.04) 1px, transparent 1px);
-  background-size: 40px 40px;
+/* Soft sculpted agency cards & buttons inspired by Gorain Technology */
+.df-card {
+  background: var(--df-card-bg);
+  box-shadow: var(--df-shadow);
+  border: 1px solid var(--df-border);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.bg-architectural-grid-dark {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-  background-size: 40px 40px;
+.df-card:hover {
+  transform: translateY(-3px);
+}
+
+.df-card-static {
+  background: var(--df-card-bg);
+  box-shadow: var(--df-shadow);
+  border: 1px solid var(--df-border);
+}
+
+.df-icon-box {
+  background: var(--df-card-bg);
+  box-shadow: var(--df-shadow-sm);
+  border: 1px solid var(--df-border);
+}
+
+.df-btn-sculpted {
+  background: var(--df-card-bg);
+  box-shadow: var(--df-shadow-sm);
+  border: 1px solid var(--df-border);
+  color: var(--df-accent);
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.df-btn-sculpted:hover {
+  background: var(--df-accent);
+  color: #ffffff;
+  border-color: var(--df-accent);
+  transform: translateY(-2px);
+}
+
+.df-section-divider {
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.dark .df-section-divider {
+  border-top: 1px solid rgba(0, 0, 0, 0.45);
 }
 
 @media (prefers-reduced-motion: reduce) {

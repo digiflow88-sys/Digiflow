@@ -32,30 +32,32 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-[#10253D] text-slate-200 border-t border-white/10">
+    <footer className="df-section-divider bg-[#ECF0F3] dark:bg-[#212428] text-[#3C3E41] dark:text-[#C4CFDE]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
-            <Logo variant="light-text" />
-            <p className="text-sm font-medium text-[#DDF3EF]">
+            <Logo variant="dark-text" />
+            <p className="text-sm font-semibold text-[#0D245C] dark:text-[#FF7A1A]">
               {t.footer.tagline}
             </p>
-            <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
+            <p className="text-sm text-[#3C3E41] dark:text-[#878E99] leading-relaxed max-w-sm">
               {t.footer.description}
             </p>
 
             {/* Language Switcher */}
-            <div className="pt-2">
-              <span className="block text-xs font-medium text-slate-400 mb-2">
+            <div className="pt-1">
+              <span className="block text-xs font-medium text-[#64748B] dark:text-[#878E99] mb-2">
                 {t.footer.languageLabel}
               </span>
-              <div className="inline-flex items-center p-0.5 bg-[#173B59] border border-white/10 rounded-lg">
+              <div className="df-icon-box inline-flex items-center p-0.5 rounded-lg">
                 <button
                   type="button"
                   onClick={() => setLanguage('en')}
                   className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors ${
-                    language === 'en' ? 'bg-[#168F87] text-white' : 'text-slate-300 hover:text-white'
+                    language === 'en'
+                      ? 'bg-[#0D245C] text-white'
+                      : 'text-[#3C3E41] dark:text-[#C4CFDE] hover:text-[#E85D04]'
                   }`}
                 >
                   English (EN)
@@ -64,7 +66,9 @@ export function Footer() {
                   type="button"
                   onClick={() => setLanguage('ta')}
                   className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors ${
-                    language === 'ta' ? 'bg-[#168F87] text-white' : 'text-slate-300 hover:text-white'
+                    language === 'ta'
+                      ? 'bg-[#0D245C] text-white'
+                      : 'text-[#3C3E41] dark:text-[#C4CFDE] hover:text-[#E85D04]'
                   }`}
                 >
                   தமிழ் (TA)
@@ -75,13 +79,15 @@ export function Footer() {
 
           {/* Quick Links */}
           <div className="lg:col-span-2">
-            <h2 className="text-sm font-semibold text-white mb-4">{t.footer.quickLinksTitle}</h2>
+            <h2 className="text-xs uppercase tracking-wider font-semibold text-[#E85D04] dark:text-[#FF7A1A] mb-4">
+              {t.footer.quickLinksTitle}
+            </h2>
             <ul className="space-y-2.5 text-sm">
               {quickLinks.map((link) => (
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="text-slate-300 hover:text-[#DDF3EF] transition-colors"
+                    className="text-[#1E2125] dark:text-[#C4CFDE] hover:text-[#E85D04] dark:hover:text-[#FF7A1A] transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -92,13 +98,15 @@ export function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h2 className="text-sm font-semibold text-white mb-4">{t.footer.servicesTitle}</h2>
+            <h2 className="text-xs uppercase tracking-wider font-semibold text-[#E85D04] dark:text-[#FF7A1A] mb-4">
+              {t.footer.servicesTitle}
+            </h2>
             <ul className="space-y-2.5 text-sm">
               {serviceLinks.map((service) => (
                 <li key={service.to}>
                   <Link
                     to={service.to}
-                    className="text-slate-300 hover:text-[#DDF3EF] transition-colors"
+                    className="text-[#1E2125] dark:text-[#C4CFDE] hover:text-[#E85D04] dark:hover:text-[#FF7A1A] transition-colors"
                   >
                     {service.label}
                   </Link>
@@ -109,20 +117,22 @@ export function Footer() {
 
           {/* Contact & Social */}
           <div className="lg:col-span-3 space-y-4">
-            <h2 className="text-sm font-semibold text-white">{t.footer.contactTitle}</h2>
+            <h2 className="text-xs uppercase tracking-wider font-semibold text-[#E85D04] dark:text-[#FF7A1A]">
+              {t.footer.contactTitle}
+            </h2>
 
-            <div className="space-y-3 text-sm text-slate-300">
+            <div className="space-y-3 text-sm">
               <div className="flex items-start gap-2.5">
-                <Globe className="w-4 h-4 text-[#168F87] mt-0.5 shrink-0" aria-hidden="true" />
+                <Globe className="w-4 h-4 text-[#E85D04] dark:text-[#FF7A1A] mt-0.5 shrink-0" aria-hidden="true" />
                 <span>{t.footer.regionsNote}</span>
               </div>
 
               {siteConfig.contactEmail && (
                 <div className="flex items-start gap-2.5">
-                  <Mail className="w-4 h-4 text-[#168F87] mt-0.5 shrink-0" aria-hidden="true" />
+                  <Mail className="w-4 h-4 text-[#E85D04] dark:text-[#FF7A1A] mt-0.5 shrink-0" aria-hidden="true" />
                   <a
                     href={`mailto:${siteConfig.contactEmail}`}
-                    className="hover:text-white transition-colors break-all"
+                    className="font-medium text-[#1E2125] dark:text-white hover:text-[#E85D04] dark:hover:text-[#FF7A1A] transition-colors break-all"
                   >
                     {siteConfig.contactEmail}
                   </a>
@@ -133,7 +143,7 @@ export function Footer() {
                 <MessageCircle className="w-4 h-4 text-[#168F87] mt-0.5 shrink-0" aria-hidden="true" />
                 <div className="space-y-1">
                   {isWhatsAppConfigured() && (
-                    <p className="text-sm font-medium text-white tabular-nums">
+                    <p className="text-sm font-semibold text-[#1E2125] dark:text-white tabular-nums">
                       {siteConfig.whatsappDisplay}
                     </p>
                   )}
@@ -141,26 +151,20 @@ export function Footer() {
                     href={buildWhatsAppUrl(t.whatsapp.defaultMessage)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[#DDF3EF] hover:text-white font-medium transition-colors"
+                    className="inline-flex items-center gap-1 text-[#168F87] hover:text-[#E85D04] font-medium transition-colors"
                   >
                     <span>{t.contactPage.whatsappAction}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
-
-              {!isWhatsAppConfigured() && (
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  {t.contactPage.whatsappConfigHint}
-                </p>
-              )}
             </div>
 
-            <div className="pt-2">
-              <span className="block text-xs font-medium text-slate-400 mb-2">
-                {t.footer.socialTitle}
-              </span>
-              {socialItems.length > 0 ? (
+            {socialItems.length > 0 && (
+              <div className="pt-2">
+                <span className="block text-xs font-medium text-[#64748B] dark:text-[#878E99] mb-2">
+                  {t.footer.socialTitle}
+                </span>
                 <div className="flex flex-wrap gap-3 text-xs">
                   {socialItems.map((item) => (
                     <a
@@ -168,25 +172,23 @@ export function Footer() {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-slate-300 hover:text-white underline underline-offset-4 transition-colors"
+                      className="text-[#1E2125] dark:text-[#C4CFDE] hover:text-[#E85D04] underline underline-offset-4 transition-colors"
                     >
                       {item.key}
                     </a>
                   ))}
                 </div>
-              ) : (
-                <p className="text-xs text-slate-400">{t.footer.socialConfigNote}</p>
-              )}
-            </div>
+              </div>
+            )}
           </div>
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
+        <div className="mt-10 pt-6 border-t border-slate-300/70 dark:border-black/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#64748B] dark:text-[#878E99]">
           <p>
             {t.footer.copyrightPrefix} {currentYear} {t.footer.copyrightSuffix}
           </p>
-          <p className="text-slate-400">{t.footer.tagline}</p>
+          <p>{t.footer.tagline}</p>
         </div>
       </div>
     </footer>

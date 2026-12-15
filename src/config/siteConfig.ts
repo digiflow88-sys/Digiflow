@@ -1,17 +1,16 @@
 export interface SiteConfig {
   brandName: string;
   shortMark: string;
+  logoUrl: string;
   siteUrl: string;
   /**
    * Configure your business WhatsApp number in international digits-only format
-   * (e.g., "94771234567" without "+" or spaces) via VITE_WHATSAPP_NUMBER
-   * or by updating this placeholder before production launch.
+   * (e.g., "94753759710" without "+" or spaces) via VITE_WHATSAPP_NUMBER.
    */
   whatsappNumber: string;
   whatsappDisplay: string;
   /**
-   * Configure your public business email via VITE_CONTACT_EMAIL.
-   * Left empty by default so no placeholder/fake email is displayed.
+   * Public business contact email.
    */
   contactEmail: string;
   /**
@@ -28,14 +27,16 @@ export interface SiteConfig {
 }
 
 const rawWhatsApp = (import.meta.env.VITE_WHATSAPP_NUMBER ?? '').trim();
+const rawEmail = (import.meta.env.VITE_CONTACT_EMAIL ?? '').trim();
 
 export const siteConfig: SiteConfig = {
   brandName: 'DigiFlow Solutions',
   shortMark: 'DF',
+  logoUrl: '/assets/aistudio/file_00000000c55882118945987679f769bc_10adf367.png',
   siteUrl: (import.meta.env.VITE_SITE_URL ?? 'https://digiflow-solutions.netlify.app').replace(/\/$/, ''),
   whatsappNumber: rawWhatsApp || '94753759710',
   whatsappDisplay: '+94 75 375 9710',
-  contactEmail: (import.meta.env.VITE_CONTACT_EMAIL ?? '').trim(),
+  contactEmail: rawEmail || 'digiflow88@gmail.com',
   formEndpoint: (import.meta.env.VITE_FORM_ENDPOINT ?? '').trim(),
   enableNetlifyForms: import.meta.env.VITE_NETLIFY_FORMS === 'true',
   socialLinks: {
@@ -57,7 +58,5 @@ export function buildWhatsAppUrl(message: string): string {
     const digitsOnly = siteConfig.whatsappNumber.replace(/\D/g, '');
     return `https://wa.me/${digitsOnly}?text=${encoded}`;
   }
-  // Safe fallback that still launches WhatsApp with the prefilled message when
-  // a business number has not yet been configured in siteConfig / env vars.
   return `https://api.whatsapp.com/send?text=${encoded}`;
 }
